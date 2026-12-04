@@ -1,6 +1,6 @@
 # Dark theme review media
 
-The screenshots compare upstream `33adf34` with the dark theme branch at `c1b992b`, using the same local sample accounts and content. Each screen or state has a 1440 px desktop capture and a 390 px mobile capture.
+The screenshots compare upstream `33adf34` with the dark theme branch at `8cff081`, using the same local sample accounts and content. Each screen or state has a 1440 px desktop capture and a 390 px mobile capture.
 
 The screen recordings show the homepage switching from light to dark and back.
 
